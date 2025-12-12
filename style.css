@@ -1,0 +1,76 @@
+body {
+    background-color: skyblue;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+
+/* Cada tela vira um bloco */
+.tela {
+    display: block;
+    width: 90%;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+/* Esconder telas */
+.escondido {
+    display: none;
+}
+
+/* Imagem ocupa a linha inteira */
+img, .img {
+    display: block !important;     /* força ocupar uma linha completa */
+    width: 100%;
+    max-width: 300px;
+    margin: 20px auto;
+    height: auto;
+}
+
+/* Inputs ocupam linha inteira */
+input {
+    display: block !important;
+    font-size: 20px;
+    padding: 10px;
+    width: 100%;
+    max-width: 300px;
+    margin: 15px auto;
+    text-align: center;
+    border-radius: 10px;
+    border: none;
+}
+
+/* Botões ocupam linha inteira */
+button {
+    display: block !important;
+    width: 100%;
+    max-width: 300px;
+    margin: 20px auto;
+    padding: 12px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    background: #ffffffcc;
+    cursor: pointer;
+}
+
+button:hover {
+    background: white;
+}
+
+/* Parágrafos ocupam a linha toda */
+p, h2, h1 {
+    display: block !important;
+    width: 100%;
+    margin: 15px auto;
+}
+
+/* Mensagem de erro */
+.erro {
+    color: red;
+}
